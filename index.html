@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanjushree M | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP MENU -->
+  <header class="topbar">
+    <a href="#home" class="logo">Sanjushree M</a>
+    <button id="menuBtn" class="menu-btn" aria-label="Open menu">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn" class="theme-btn">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. HOME -->
+    <section id="home" class="hero">
+      <p class="hello">Hello, I am</p>
+      <h1>Sanjushree M</h1>
+      <p class="role">Web Development Intern</p>
+      <p class="intro">I am learning to build websites with HTML, CSS and JavaScript. This is my first portfolio.</p>
+      <div class="buttons">
+        <a href="#projects" class="btn primary">See my projects</a>
+        <a href="#contact" class="btn">Contact me</a>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a second year B.Tech student in Artificial intelligence and data science. I enjoy solving problems with code and I am learning how to build websites amd apps.I know C,python and java, and I am now learning HTML,CSS and JavaScript during my internship. I want to build useful projects and improve my skills step by step.</p>
+    </section>
+
+    <!-- 3. EDUCATION -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="list">
+        <div class="item">
+          <h3>B.Tech in Artificial Intelligence (2nd year)</h3>
+          <p>Dhaanish Chennai College of Engineering</p>
+          <p class="small">2025 - 2029</p>
+        </div>
+        <div class="item">
+          <h3>Higher Secondary (12th)</h3>
+          <p>La chatelaine junior college</p>
+          <p class="small">2025</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <p class="hint">Click a skill to see how comfortable I am with it.</p>
+      <div class="skills">
+        <button class="skill" data-level="Good">C</button>
+        <button class="skill" data-level="Good">python</button>
+        <button class="skill" data-level="Beginner">Java</button>
+        <button class="skill" data-level="learning">HTML</button>
+        <button class="skill" data-level="Beginner">Javascript</button>
+      </div>
+      <p id="skillInfo" class="skill-info"></p>
+    </section>
+
+    <!-- 5. PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Simple calculator</h3>
+          <p>A calculator that adds, subtracts,multiples and divides. Built with python</p>
+          <a href="#" target="_blank">https://github.com/sanjushree24/lab-manual/blob/main/SimpleCalculator.java</a>
+        </article>
+        <article class="card">
+          <h3>Reality Tracker(java)</h3>
+          <p>A program that checks the given information is true or false. Built with Java</p>
+          <a href="#" target="_blank">https://github.com/sanjushree24/academic-project/blob/main/RealityTrackerGUI.java</a>
+        </article>
+        <article class="card">
+          <h3>This Portfolio</h3>
+          <p>My personal website, built with HTML, CSS and JavaScript. Works on phone and laptop.</p>
+          <a href="#" target="_blank">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to talk? Send me a message.</p>
+      <form id="contactForm" class="form">
+        <label for="name">Your name</label>
+        <input id="name" type="text" placeholder="Your name">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+        <button type="submit" class="btn primary">Send by email</button>
+        <p id="formNote" class="form-note"></p>
+      </form>
+      <p class="links">
+        <a href="mailto:sanjushree708@gmail.com">sanjushree708@gmail.com</a> |
+        <a href="https://www.linkedin.com/in/sanjushree-m-239742375" target="_blank">https://www.linkedin.com/in/sanjushree-m-239742375</a> |
+        <a href="https://github.com/sanjushree24" target="_blank">https://github.com/sanjushree24</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sanjushree M</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
